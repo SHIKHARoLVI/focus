@@ -1,0 +1,15 @@
+I hope everyone had a great Thanksgiving if you celebrate! We will be starting the roadmap with a little test sprint to see how the UI/UX team builds applications. It is due next Friday and is mandatory for all the UI/UX team. The specification is open-ended, and everyone on the team will individually be building applications that demonstrate some knowledge of Linux and its APIs and libraries. The requirement document can be found at https://docs.google.com/document/d/1AeQIvkMqzD2wdQPGTOp3rLQHCveASJ9k2MwDHeHDQM8/edit?usp=sharing
+Please contact me if you have any questions.
+
+
+TASKS:
+This is an open-ended sprint that must be completed in a week. You are not expected to spend more than a few days working on your project, but try to make it look great with the time you have.
+Pick a GUI library of your choice in a programming language of your choice and build an application. (except Java)
+Ex. GTK, QT, Electron, wxWidgets
+Your application must not run in the browser, it must be a desktop application.
+Either show you can pull existing data from the system, whether it is user data, application data, or hardware information (e.g. using D-Bus to retrieve data from GNOME applications/utilities or using a keyring library), or show that you can store and retrieve structured data using common Linux utilities (such as following the XDG Base Directory specification to store application data).
+Try to display the information in a nice way.
+The demo widgets contain an example of this functionality. If you have worked on one of the demo applications that have used data from the system you must create something new that does not copy the functionality of one of these previous programs.
+Message Rhys for feedback and help.
+
+OUTPUT:    You must push the finished code to your Lux Vitae GitHub account, with a README.md file containing a quick description of your application and an example image of you running it. Message Rhys when finished.
